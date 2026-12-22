@@ -1,0 +1,4 @@
+runtime: php@8.4
+
+health:
+  path: /healthz
